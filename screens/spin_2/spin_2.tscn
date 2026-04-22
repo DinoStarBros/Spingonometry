@@ -1,4 +1,4 @@
-[gd_scene load_steps=29 format=3 uid="uid://dwge7tkafeews"]
+[gd_scene format=3 uid="uid://dwge7tkafeews"]
 
 [ext_resource type="Script" uid="uid://dhx4wr20mmt4" path="res://screens/spin_2/spin_2.gd" id="1_wi6rd"]
 [ext_resource type="Script" uid="uid://bweh8jvtipns3" path="res://stuff/wheel/6sect_wheel.gd" id="2_u7hj5"]
@@ -139,7 +139,7 @@ outline_color = Color(0, 0, 0, 1)
 shadow_color = Color(0.24269372, 0.24269372, 0.24269372, 1)
 shadow_offset = Vector2(-6.47, 10.935)
 
-[node name="spin2" type="Control"]
+[node name="spin2" type="Control" unique_id=156625643]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -148,7 +148,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_wi6rd")
 
-[node name="difficulty_label" type="Label" parent="."]
+[node name="difficulty_label" type="Label" parent="." unique_id=1208538009]
 unique_name_in_owner = true
 layout_mode = 1
 offset_left = 24.0
@@ -158,7 +158,7 @@ offset_bottom = 63.0
 text = "Difficulty: Medium"
 label_settings = SubResource("LabelSettings_0gv5g")
 
-[node name="arrow" type="Sprite2D" parent="."]
+[node name="arrow" type="Sprite2D" parent="." unique_id=992332392]
 unique_name_in_owner = true
 z_index = 2
 position = Vector2(595, 355)
@@ -166,26 +166,24 @@ scale = Vector2(2, 2)
 texture = ExtResource("5_sony7")
 flip_h = true
 
-[node name="arrownim" type="AnimationPlayer" parent="arrow"]
+[node name="arrownim" type="AnimationPlayer" parent="arrow" unique_id=1967000823]
 unique_name_in_owner = true
-libraries = {
-&"": SubResource("AnimationLibrary_yj1vx")
-}
+libraries/ = SubResource("AnimationLibrary_yj1vx")
 
-[node name="sect6_wheel" type="Node2D" parent="."]
+[node name="sect6_wheel" type="Node2D" parent="." unique_id=717375093]
 unique_name_in_owner = true
 position = Vector2(281.00003, 355.00003)
 rotation = 0.5235988
 scale = Vector2(1.3, 1.3)
 script = ExtResource("2_u7hj5")
 
-[node name="l1" type="Line2D" parent="sect6_wheel"]
+[node name="l1" type="Line2D" parent="sect6_wheel" unique_id=497708857]
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="cot" type="Label" parent="sect6_wheel/l1"]
+[node name="cot" type="Label" parent="sect6_wheel/l1" unique_id=41032074]
 unique_name_in_owner = true
 offset_left = 12.512222
 offset_right = 99.51222
@@ -195,14 +193,14 @@ text = "Cotangent"
 label_settings = ExtResource("3_ej073")
 metadata/_edit_use_anchors_ = true
 
-[node name="l2" type="Line2D" parent="sect6_wheel"]
+[node name="l2" type="Line2D" parent="sect6_wheel" unique_id=625842084]
 rotation = 1.0472
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="sec" type="Label" parent="sect6_wheel/l2"]
+[node name="sec" type="Label" parent="sect6_wheel/l2" unique_id=994398797]
 unique_name_in_owner = true
 offset_left = 19.8
 offset_right = 66.8
@@ -212,14 +210,14 @@ text = "Secant"
 label_settings = ExtResource("3_ej073")
 metadata/_edit_use_anchors_ = true
 
-[node name="l3" type="Line2D" parent="sect6_wheel"]
+[node name="l3" type="Line2D" parent="sect6_wheel" unique_id=1020180195]
 rotation = 2.0944
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="csc" type="Label" parent="sect6_wheel/l3"]
+[node name="csc" type="Label" parent="sect6_wheel/l3" unique_id=1573455676]
 unique_name_in_owner = true
 offset_left = 9.8934765
 offset_top = -0.06835079
@@ -230,14 +228,14 @@ text = "Cosecant"
 label_settings = ExtResource("3_ej073")
 metadata/_edit_use_anchors_ = true
 
-[node name="l4" type="Line2D" parent="sect6_wheel"]
+[node name="l4" type="Line2D" parent="sect6_wheel" unique_id=767696554]
 rotation = 3.14159
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="tan" type="Label" parent="sect6_wheel/l4"]
+[node name="tan" type="Label" parent="sect6_wheel/l4" unique_id=522864412]
 offset_left = 19.8
 offset_right = 66.8
 offset_bottom = 23.0
@@ -246,14 +244,14 @@ text = "Tangent"
 label_settings = ExtResource("3_ej073")
 metadata/_edit_use_anchors_ = true
 
-[node name="l5" type="Line2D" parent="sect6_wheel"]
+[node name="l5" type="Line2D" parent="sect6_wheel" unique_id=942742842]
 rotation = -2.0943954
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="cos" type="Label" parent="sect6_wheel/l5"]
+[node name="cos" type="Label" parent="sect6_wheel/l5" unique_id=144156480]
 offset_left = 19.8
 offset_right = 66.8
 offset_bottom = 23.0
@@ -262,14 +260,14 @@ text = "Cosine"
 label_settings = ExtResource("3_ej073")
 metadata/_edit_use_anchors_ = true
 
-[node name="l6" type="Line2D" parent="sect6_wheel"]
+[node name="l6" type="Line2D" parent="sect6_wheel" unique_id=1621618356]
 rotation = -1.0471953
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="sin" type="Label" parent="sect6_wheel/l6"]
+[node name="sin" type="Label" parent="sect6_wheel/l6" unique_id=1356907146]
 offset_left = 12.7241535
 offset_top = 0.10336137
 offset_right = 99.72415
@@ -278,13 +276,13 @@ scale = Vector2(0.5, 0.5)
 text = "Sine"
 label_settings = ExtResource("3_ej073")
 
-[node name="shadow_wheel" type="Node2D" parent="sect6_wheel"]
+[node name="shadow_wheel" type="Node2D" parent="sect6_wheel" unique_id=1891475068]
 modulate = Color(0, 0, 0, 1)
 z_index = -1
 scale = Vector2(1.03, 1.03)
 script = ExtResource("4_iiutg")
 
-[node name="angle_mode" type="ColorRect" parent="."]
+[node name="angle_mode" type="ColorRect" parent="." unique_id=533443902]
 visible = false
 layout_mode = 0
 offset_left = 600.0
@@ -294,14 +292,12 @@ offset_bottom = 663.99915
 rotation = 6.2831855
 color = Color(0, 0, 0, 1)
 
-[node name="angle_mode_anim" type="AnimationPlayer" parent="angle_mode"]
+[node name="angle_mode_anim" type="AnimationPlayer" parent="angle_mode" unique_id=1259365928]
 unique_name_in_owner = true
 root_node = NodePath("../deg_or_rad")
-libraries = {
-&"": SubResource("AnimationLibrary_7narw")
-}
+libraries/ = SubResource("AnimationLibrary_7narw")
 
-[node name="deg_or_rad" type="Label" parent="angle_mode"]
+[node name="deg_or_rad" type="Label" parent="angle_mode" unique_id=1501918996]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 10.0
@@ -312,18 +308,18 @@ text = "Angle Mode:
 Degrees"
 label_settings = SubResource("LabelSettings_7narw")
 
-[node name="angle_wheel" type="Node2D" parent="."]
+[node name="angle_wheel" type="Node2D" parent="." unique_id=1101253077]
 position = Vector2(1115, 419)
 scale = Vector2(2, 2)
 script = ExtResource("8_yj1vx")
 
-[node name="0" type="Line2D" parent="angle_wheel"]
+[node name="0" type="Line2D" parent="angle_wheel" unique_id=1350957954]
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg0" type="Label" parent="angle_wheel/0"]
+[node name="deg0" type="Label" parent="angle_wheel/0" unique_id=1309210868]
 visible = false
 offset_left = 65.71642
 offset_top = -8.252063
@@ -332,14 +328,14 @@ offset_bottom = 8.747937
 text = "0"
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="30" type="Line2D" parent="angle_wheel/0"]
+[node name="30" type="Line2D" parent="angle_wheel/0" unique_id=759237982]
 rotation = -0.5235988
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg30" type="Label" parent="angle_wheel/0/30"]
+[node name="deg30" type="Label" parent="angle_wheel/0/30" unique_id=976305957]
 visible = false
 offset_left = 65.81712
 offset_top = -6.871805
@@ -349,14 +345,14 @@ text = "30
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="45" type="Line2D" parent="angle_wheel/0"]
+[node name="45" type="Line2D" parent="angle_wheel/0" unique_id=1435389916]
 rotation = -0.7853982
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg45" type="Label" parent="angle_wheel/0/45"]
+[node name="deg45" type="Label" parent="angle_wheel/0/45" unique_id=210062927]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -366,14 +362,14 @@ text = "45
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="60" type="Line2D" parent="angle_wheel/0"]
+[node name="60" type="Line2D" parent="angle_wheel/0" unique_id=2057430054]
 rotation = -1.0471976
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg60" type="Label" parent="angle_wheel/0/60"]
+[node name="deg60" type="Label" parent="angle_wheel/0/60" unique_id=1183688824]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -382,14 +378,14 @@ offset_bottom = 31.058817
 text = "60"
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="90" type="Line2D" parent="angle_wheel"]
+[node name="90" type="Line2D" parent="angle_wheel" unique_id=12879078]
 rotation = -1.5707964
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg90" type="Label" parent="angle_wheel/90"]
+[node name="deg90" type="Label" parent="angle_wheel/90" unique_id=355593751]
 visible = false
 offset_left = 65.777374
 offset_top = -5.9411774
@@ -399,14 +395,14 @@ text = "90
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="120" type="Line2D" parent="angle_wheel/90"]
+[node name="120" type="Line2D" parent="angle_wheel/90" unique_id=621961779]
 rotation = -0.5235988
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg120" type="Label" parent="angle_wheel/90/120"]
+[node name="deg120" type="Label" parent="angle_wheel/90/120" unique_id=171137088]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -415,14 +411,14 @@ offset_bottom = 31.058817
 text = "120"
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="135" type="Line2D" parent="angle_wheel/90"]
+[node name="135" type="Line2D" parent="angle_wheel/90" unique_id=848967367]
 rotation = -0.7853982
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg135" type="Label" parent="angle_wheel/90/135"]
+[node name="deg135" type="Label" parent="angle_wheel/90/135" unique_id=2017655925]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -432,14 +428,14 @@ text = "135
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="150" type="Line2D" parent="angle_wheel/90"]
+[node name="150" type="Line2D" parent="angle_wheel/90" unique_id=1575563]
 rotation = -1.0471976
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg150" type="Label" parent="angle_wheel/90/150"]
+[node name="deg150" type="Label" parent="angle_wheel/90/150" unique_id=1848809983]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -448,14 +444,14 @@ offset_bottom = 31.058817
 text = "150"
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="180" type="Line2D" parent="angle_wheel"]
+[node name="180" type="Line2D" parent="angle_wheel" unique_id=1498268466]
 rotation = -3.1415925
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg180" type="Label" parent="angle_wheel/180"]
+[node name="deg180" type="Label" parent="angle_wheel/180" unique_id=1717666645]
 visible = false
 offset_left = 65.777374
 offset_top = -5.941185
@@ -465,14 +461,14 @@ text = "180
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="210" type="Line2D" parent="angle_wheel/180"]
+[node name="210" type="Line2D" parent="angle_wheel/180" unique_id=2023787591]
 rotation = -0.5235988
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg210" type="Label" parent="angle_wheel/180/210"]
+[node name="deg210" type="Label" parent="angle_wheel/180/210" unique_id=423721273]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -483,14 +479,14 @@ text = "210
 label_settings = SubResource("LabelSettings_yj1vx")
 metadata/_edit_use_anchors_ = true
 
-[node name="225" type="Line2D" parent="angle_wheel/180"]
+[node name="225" type="Line2D" parent="angle_wheel/180" unique_id=1804119825]
 rotation = -0.7853982
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg225" type="Label" parent="angle_wheel/180/225"]
+[node name="deg225" type="Label" parent="angle_wheel/180/225" unique_id=140810474]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -500,14 +496,14 @@ text = "225"
 label_settings = SubResource("LabelSettings_yj1vx")
 metadata/_edit_use_anchors_ = true
 
-[node name="240" type="Line2D" parent="angle_wheel/180"]
+[node name="240" type="Line2D" parent="angle_wheel/180" unique_id=1885306073]
 rotation = -1.0471976
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg240" type="Label" parent="angle_wheel/180/240"]
+[node name="deg240" type="Label" parent="angle_wheel/180/240" unique_id=445757080]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -517,14 +513,14 @@ text = "240
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="270" type="Line2D" parent="angle_wheel"]
+[node name="270" type="Line2D" parent="angle_wheel" unique_id=802216954]
 rotation = 1.5707964
 scale = Vector2(3.1, 3.1)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg270" type="Label" parent="angle_wheel/270"]
+[node name="deg270" type="Label" parent="angle_wheel/270" unique_id=76769807]
 visible = false
 offset_left = 65.777374
 offset_top = -5.9411774
@@ -533,14 +529,14 @@ offset_bottom = 31.058823
 text = "270"
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="300" type="Line2D" parent="angle_wheel/270"]
+[node name="300" type="Line2D" parent="angle_wheel/270" unique_id=585541590]
 rotation = -0.5235988
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg300" type="Label" parent="angle_wheel/270/300"]
+[node name="deg300" type="Label" parent="angle_wheel/270/300" unique_id=1923444285]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -550,14 +546,14 @@ text = "300
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="315" type="Line2D" parent="angle_wheel/270"]
+[node name="315" type="Line2D" parent="angle_wheel/270" unique_id=812971663]
 rotation = -0.7853982
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg315" type="Label" parent="angle_wheel/270/315"]
+[node name="deg315" type="Label" parent="angle_wheel/270/315" unique_id=1638296090]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -567,14 +563,14 @@ text = "315
 "
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="330" type="Line2D" parent="angle_wheel/270"]
+[node name="330" type="Line2D" parent="angle_wheel/270" unique_id=1131470226]
 rotation = -1.0471976
 scale = Vector2(0.9999999, 0.9999999)
 points = PackedVector2Array(0, 0, 65, 0)
 width = 0.5
 default_color = Color(0, 0, 0, 1)
 
-[node name="deg330" type="Label" parent="angle_wheel/270/330"]
+[node name="deg330" type="Label" parent="angle_wheel/270/330" unique_id=252564207]
 visible = false
 offset_left = 65.77738
 offset_top = -5.9411826
@@ -583,20 +579,20 @@ offset_bottom = 31.058817
 text = "330"
 label_settings = SubResource("LabelSettings_yj1vx")
 
-[node name="get_problem" type="TouchScreenButton" parent="."]
+[node name="get_problem" type="TouchScreenButton" parent="." unique_id=800449171]
 unique_name_in_owner = true
 position = Vector2(340, 889)
 shape = SubResource("RectangleShape2D_ixtux")
 action = "spin"
 
-[node name="ColorRect" type="ColorRect" parent="get_problem"]
+[node name="ColorRect" type="ColorRect" parent="get_problem" unique_id=191239168]
 offset_left = -205.0
 offset_top = -50.0
 offset_right = 205.0
 offset_bottom = 50.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="get_problem"]
+[node name="Label" type="Label" parent="get_problem" unique_id=264024464]
 offset_left = -202.0
 offset_top = -50.0
 offset_right = 204.0
@@ -604,20 +600,20 @@ offset_bottom = 51.0
 text = "Get Problem"
 label_settings = SubResource("LabelSettings_ixtux")
 
-[node name="start_timer" type="TouchScreenButton" parent="."]
+[node name="start_timer" type="TouchScreenButton" parent="." unique_id=888792224]
 unique_name_in_owner = true
 position = Vector2(814, 889)
 shape = SubResource("RectangleShape2D_1mgeg")
 action = "start_timer"
 
-[node name="ColorRect" type="ColorRect" parent="start_timer"]
+[node name="ColorRect" type="ColorRect" parent="start_timer" unique_id=879758611]
 offset_left = -205.0
 offset_top = -50.0
 offset_right = 205.0
 offset_bottom = 50.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="start_timer"]
+[node name="Label" type="Label" parent="start_timer" unique_id=1637993141]
 offset_left = -202.0
 offset_top = -50.0
 offset_right = 204.0
@@ -625,20 +621,20 @@ offset_bottom = 51.0
 text = "Start Timer"
 label_settings = SubResource("LabelSettings_ixtux")
 
-[node name="skip_timer" type="TouchScreenButton" parent="."]
+[node name="skip_timer" type="TouchScreenButton" parent="." unique_id=1783371787]
 unique_name_in_owner = true
 position = Vector2(1584, 889)
 shape = SubResource("RectangleShape2D_0gv5g")
 action = "skip_timer"
 
-[node name="ColorRect" type="ColorRect" parent="skip_timer"]
+[node name="ColorRect" type="ColorRect" parent="skip_timer" unique_id=1713824269]
 offset_left = -205.0
 offset_top = -50.0
 offset_right = 205.0
 offset_bottom = 50.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="skip_timer"]
+[node name="Label" type="Label" parent="skip_timer" unique_id=1998136290]
 offset_left = -179.0
 offset_top = -50.0
 offset_right = 227.0
@@ -646,21 +642,21 @@ offset_bottom = 51.0
 text = "Skip Timer"
 label_settings = SubResource("LabelSettings_ixtux")
 
-[node name="exit" type="TouchScreenButton" parent="."]
+[node name="exit" type="TouchScreenButton" parent="." unique_id=628584590]
 unique_name_in_owner = true
 position = Vector2(1829, 64.00012)
 scale = Vector2(0.7, 0.7)
 shape = SubResource("RectangleShape2D_7narw")
 action = "ESC"
 
-[node name="ColorRect" type="ColorRect" parent="exit"]
+[node name="ColorRect" type="ColorRect" parent="exit" unique_id=1485617533]
 offset_left = -78.5715
 offset_top = -50.0
 offset_right = 80.714264
 offset_bottom = 50.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="exit/ColorRect"]
+[node name="Label" type="Label" parent="exit/ColorRect" unique_id=1612727299]
 layout_mode = 0
 offset_left = 12.143032
 offset_right = 151.14304
@@ -668,28 +664,28 @@ offset_bottom = 101.0
 text = "Exit"
 label_settings = SubResource("LabelSettings_ixtux")
 
-[node name="sfx" type="Node" parent="."]
+[node name="sfx" type="Node" parent="." unique_id=1189048844]
 
-[node name="spinClick" type="AudioStreamPlayer" parent="sfx"]
+[node name="spinClick" type="AudioStreamPlayer" parent="sfx" unique_id=1605751825]
 unique_name_in_owner = true
 stream = ExtResource("7_j6yei")
 pitch_scale = 5.0
 bus = &"SFX"
 
-[node name="clock_ticking" type="AudioStreamPlayer" parent="sfx"]
+[node name="clock_ticking" type="AudioStreamPlayer" parent="sfx" unique_id=1008855023]
 unique_name_in_owner = true
 stream = ExtResource("8_1mgeg")
 
-[node name="times_up" type="AudioStreamPlayer" parent="sfx"]
+[node name="times_up" type="AudioStreamPlayer" parent="sfx" unique_id=1468689028]
 unique_name_in_owner = true
 stream = ExtResource("9_0gv5g")
 volume_db = 10.0
 
-[node name="wheel_rot_accel_timer" type="Timer" parent="."]
+[node name="wheel_rot_accel_timer" type="Timer" parent="." unique_id=89028792]
 unique_name_in_owner = true
 one_shot = true
 
-[node name="balatro_bg" type="ColorRect" parent="."]
+[node name="balatro_bg" type="ColorRect" parent="." unique_id=305444689]
 z_index = -5
 material = SubResource("ShaderMaterial_sony7")
 layout_mode = 1
@@ -704,25 +700,25 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="angles_arrays" type="Node2D" parent="."]
+[node name="angles_arrays" type="Node2D" parent="." unique_id=775698365]
 unique_name_in_owner = true
 script = ExtResource("9_ixtux")
 
-[node name="answers_arrays" type="Node2D" parent="."]
+[node name="answers_arrays" type="Node2D" parent="." unique_id=1427306982]
 unique_name_in_owner = true
 script = ExtResource("10_7narw")
 
-[node name="angle_arrow_pivot" type="Node2D" parent="."]
+[node name="angle_arrow_pivot" type="Node2D" parent="." unique_id=2116357859]
 unique_name_in_owner = true
 position = Vector2(1115, 419)
 
-[node name="angle_arrow" type="Sprite2D" parent="angle_arrow_pivot"]
+[node name="angle_arrow" type="Sprite2D" parent="angle_arrow_pivot" unique_id=708773336]
 position = Vector2(442, 0)
 scale = Vector2(2, 2)
 texture = ExtResource("5_sony7")
 flip_h = true
 
-[node name="angle_label" type="Label" parent="."]
+[node name="angle_label" type="Label" parent="." unique_id=2133527111]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 1089.0
@@ -732,7 +728,7 @@ offset_bottom = 469.0
 text = "0°"
 label_settings = SubResource("LabelSettings_1mgeg")
 
-[node name="trig_func_label" type="Label" parent="."]
+[node name="trig_func_label" type="Label" parent="." unique_id=770012576]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 207.0
@@ -742,7 +738,7 @@ offset_bottom = 710.0
 text = "Sine"
 label_settings = SubResource("LabelSettings_1mgeg")
 
-[node name="answer_label" type="Label" parent="."]
+[node name="answer_label" type="Label" parent="." unique_id=702642106]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 1089.0
@@ -752,11 +748,11 @@ offset_bottom = 940.0
 text = "Final Answer: \\u221A5"
 label_settings = SubResource("LabelSettings_1mgeg")
 
-[node name="answer_timer" type="Timer" parent="."]
+[node name="answer_timer" type="Timer" parent="." unique_id=247433941]
 unique_name_in_owner = true
 one_shot = true
 
-[node name="time_left_label" type="Label" parent="."]
+[node name="time_left_label" type="Label" parent="." unique_id=1719434651]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 1493.0

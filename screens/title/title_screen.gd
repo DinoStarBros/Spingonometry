@@ -36,3 +36,8 @@ func spawn_num_fall_txt() -> void:
 	add_child(num_fall_txt)
 	
 	%numFallSpawnTimer.start(randf_range(.5, 2))
+
+#The text-based scene at path "res://screens/title/title_screen.tscn" is large on disk (27.69 MiB), likely because it has embedded binary data.
+#This slows down scene saving and loading.
+#Consider saving its binary subresource(s) to a binary `.res` file or saving the scene as a binary `.scn` file.
+#This warning can be disabled in the Editor Settings (FileSystem > On Save > Warn on Saving Large Text Resources).

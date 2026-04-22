@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://bp71puaufxxvj"]
+[gd_scene format=3 uid="uid://bp71puaufxxvj"]
 
 [ext_resource type="Script" uid="uid://8tv70iganhr8" path="res://screens/difficulty_select/difficulty_select.gd" id="1_h8ld2"]
 [ext_resource type="Shader" uid="uid://bhe5gtq46s652" path="res://shaders/balatro_bg.gdshader" id="2_31shr"]
@@ -27,7 +27,7 @@ font_size = 100
 [sub_resource type="LabelSettings" id="LabelSettings_31shr"]
 font_size = 150
 
-[node name="difficulty_select" type="Control"]
+[node name="difficulty_select" type="Control" unique_id=194051395]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -36,7 +36,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_h8ld2")
 
-[node name="balatro_bg" type="ColorRect" parent="."]
+[node name="balatro_bg" type="ColorRect" parent="." unique_id=414041241]
 z_index = -5
 material = SubResource("ShaderMaterial_04msk")
 layout_mode = 1
@@ -51,21 +51,21 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="exit" type="TouchScreenButton" parent="."]
+[node name="exit" type="TouchScreenButton" parent="." unique_id=2016419334]
 unique_name_in_owner = true
 position = Vector2(1829, 64.00012)
 scale = Vector2(0.7, 0.7)
 shape = SubResource("RectangleShape2D_31shr")
 action = "ESC"
 
-[node name="ColorRect" type="ColorRect" parent="exit"]
+[node name="ColorRect" type="ColorRect" parent="exit" unique_id=1079107367]
 offset_left = -78.5715
 offset_top = -50.0
 offset_right = 80.714264
 offset_bottom = 50.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="exit/ColorRect"]
+[node name="Label" type="Label" parent="exit/ColorRect" unique_id=1826813174]
 layout_mode = 0
 offset_left = 12.143032
 offset_right = 151.14304
@@ -73,7 +73,7 @@ offset_bottom = 101.0
 text = "Exit"
 label_settings = SubResource("LabelSettings_04msk")
 
-[node name="difficulties" type="HBoxContainer" parent="."]
+[node name="difficulties" type="HBoxContainer" parent="." unique_id=1490705605]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -88,7 +88,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 10
 
-[node name="easy" type="Button" parent="difficulties"]
+[node name="easy" type="Button" parent="difficulties" unique_id=1600023080]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
@@ -97,7 +97,7 @@ text = "Easy:
 - Angle can't go past 360
 - 30 seconds"
 
-[node name="medium" type="Button" parent="difficulties"]
+[node name="medium" type="Button" parent="difficulties" unique_id=741075906]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
@@ -106,7 +106,7 @@ text = "Medium:
 - Angle can go past >360
 - 60 Seconds"
 
-[node name="hard" type="Button" parent="difficulties"]
+[node name="hard" type="Button" parent="difficulties" unique_id=1585929987]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
@@ -116,7 +116,7 @@ Csc Sec Cot
 - Angle can go past >360
 - 90 seconds"
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=905427023]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
