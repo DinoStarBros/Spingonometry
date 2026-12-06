@@ -201,7 +201,7 @@ func _get_answer() -> void:
 	
 	answer_label.text = str(
 		"Final answer:
-		", 
+		",
 		answers_arrays.trig_funcs_array[current_trig_func][angle_index]
 	)
 
